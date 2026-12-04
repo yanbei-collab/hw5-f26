@@ -53,6 +53,8 @@ mute.addEventListener("click", function(){
 	}
 })
 
+document.querySelector("#volume").textContent = video.volume * 100 + "%";
+
 slider.addEventListener("change", function(){
 	video.volume = slider.value / 100;
 	document.querySelector("#volume").textContent = slider.value + "%";
